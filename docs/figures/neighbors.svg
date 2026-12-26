@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 408" width="1120" height="408" lang="zh-CN" role="img" aria-labelledby="title description">
+<title id="title">左边线的下一步，从哪里开始找？</title><desc id="description">八邻域搜索   /   左侧示例</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, WenQuanYi Micro Hei, sans-serif">
+<rect x="0" y="0" width="1120" height="408" rx="20" fill="#f6f8fb" />
+<text x="34" y="49" font-size="28" font-weight="700" fill="#132d4a" text-anchor="start">左边线的下一步，从哪里开始找？</text>
+<path d="M34 72L1086 72" fill="none" stroke="#ccd9e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1086" y="48" font-size="20" font-weight="500" fill="#465f78" text-anchor="end">八邻域搜索   /   左侧示例</text>
+<text x="42" y="111" font-size="22" font-weight="700" fill="#132d4a" text-anchor="start">本次向上走，命中 5 号点</text>
+<rect x="42" y="137" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="79" y="183" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">4</text>
+<rect x="121" y="137" width="74" height="74" rx="8" fill="#1564bd" stroke="#1564bd"/>
+<text x="158" y="183" font-size="26" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="200" y="137" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="237" y="183" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">6</text>
+<rect x="42" y="216" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="79" y="262" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">3</text>
+<rect x="121" y="216" width="74" height="74" rx="8" fill="#132d4a" stroke="#132d4a"/>
+<text x="158" y="262" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle">当前</text>
+<rect x="200" y="216" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="237" y="262" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">7</text>
+<rect x="42" y="295" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="79" y="341" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">2</text>
+<rect x="121" y="295" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="158" y="341" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">1</text>
+<rect x="200" y="295" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="237" y="341" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">8</text>
+<path d="M158 219L158 207" fill="none" stroke="#07816c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M158 207L164.78 216.9" fill="none" stroke="#07816c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M158 207L151.22 216.9" fill="none" stroke="#07816c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="301" y="176" font-size="21" font-weight="700" fill="#1564bd" text-anchor="start">上一步命中 5</text>
+<text x="301" y="220" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">把 7 记到 posofleft。</text>
+<text x="301" y="255" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">这是起扫前的编号。</text>
+<text x="301" y="324" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">当前点往上移一格。</text>
+<text x="582" y="111" font-size="22" font-weight="700" fill="#132d4a" text-anchor="start">走到新点，先查右上方</text>
+<rect x="582" y="137" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="619" y="183" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">4</text>
+<rect x="661" y="137" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="698" y="183" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">5</text>
+<rect x="740" y="137" width="74" height="74" rx="8" fill="#1564bd" stroke="#1564bd"/>
+<text x="777" y="183" font-size="26" font-weight="600" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="582" y="216" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="619" y="262" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">3</text>
+<rect x="661" y="216" width="74" height="74" rx="8" fill="#132d4a" stroke="#132d4a"/>
+<text x="698" y="262" font-size="20" font-weight="600" fill="#ffffff" text-anchor="middle">当前</text>
+<rect x="740" y="216" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="777" y="262" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">7</text>
+<rect x="582" y="295" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="619" y="341" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">2</text>
+<rect x="661" y="295" width="74" height="74" rx="8" fill="#f9e3cf" stroke="#f9e3cf"/>
+<text x="698" y="341" font-size="26" font-weight="600" fill="#a9590a" text-anchor="middle">1</text>
+<rect x="740" y="295" width="74" height="74" rx="8" fill="#ffffff" stroke="#ccd9e6"/>
+<text x="777" y="341" font-size="26" font-weight="600" fill="#465f78" text-anchor="middle">8</text>
+<path d="M732 216L747 200" fill="none" stroke="#07816c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M747 200L745.17 211.86" fill="none" stroke="#07816c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M747 200L735.28 202.59" fill="none" stroke="#07816c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="839" y="176" font-size="21" font-weight="700" fill="#1564bd" text-anchor="start">下一步先检查 6</text>
+<text x="839" y="220" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">先把编号减一，</text>
+<text x="839" y="255" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">再按 6、5、4… 寻找。</text>
+<text x="839" y="324" font-size="19" font-weight="600" fill="#a9590a" text-anchor="start">1 是刚走过的旧点。</text>
+<path d="M549 98L549 376" fill="none" stroke="#ccd9e6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</g></svg>

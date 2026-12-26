@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 458" width="1120" height="458" lang="zh-CN" role="img" aria-labelledby="title description">
+<title id="title">绕锥时，什么时候才换边？</title><desc id="description">位置变化示意   /   非实拍帧</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, WenQuanYi Micro Hei, sans-serif">
+<rect x="0" y="0" width="1120" height="458" rx="20" fill="#f6f8fb" />
+<text x="34" y="49" font-size="28" font-weight="700" fill="#132d4a" text-anchor="start">绕锥时，什么时候才换边？</text>
+<path d="M34 72L1086 72" fill="none" stroke="#ccd9e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1086" y="48" font-size="20" font-weight="500" fill="#465f78" text-anchor="end">位置变化示意   /   非实拍帧</text>
+<text x="36" y="114" font-size="22" font-weight="700" fill="#132d4a" text-anchor="start">①  允许换边</text>
+<rect x="36" y="140" width="327" height="208.8" rx="4" fill="#e2eaf2" />
+<path d="M44 348.79999999999995l89 -209h132l91 209Z" fill="#fff"/>
+<path d="M38 256L361 256" fill="none" stroke="#1564bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="45" y="250" font-size="18" font-weight="600" fill="#1564bd" text-anchor="start">50</text>
+<path d="M38 323.28L361 323.28" fill="none" stroke="#a9590a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="45" y="317.28" font-size="18" font-weight="600" fill="#a9590a" text-anchor="start">79</text>
+<rect x="140" y="239.76" width="30" height="27.84" rx="2" fill="#ffcf59" stroke="#a9590a" stroke-width="1.8"/>
+<path d="M135 239.76L175 239.76" fill="none" stroke="#132d4a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M155 239.76l22 -37h22" fill="none" stroke="#465f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="207" y="209.76" font-size="19" font-weight="600" fill="#132d4a" text-anchor="start">上沿 43</text>
+<text x="36" y="387" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">框上沿在第 50 行或更高。</text>
+<text x="36" y="424" font-size="20" font-weight="600" fill="#07816c" text-anchor="start">打开一次换边机会</text>
+<text x="394" y="114" font-size="22" font-weight="700" fill="#132d4a" text-anchor="start">②  先记住，不切换</text>
+<rect x="394" y="140" width="327" height="208.8" rx="4" fill="#e2eaf2" />
+<path d="M402 348.79999999999995l89 -209h132l91 209Z" fill="#fff"/>
+<path d="M396 256L719 256" fill="none" stroke="#1564bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="403" y="250" font-size="18" font-weight="600" fill="#1564bd" text-anchor="start">50</text>
+<path d="M396 323.28L719 323.28" fill="none" stroke="#a9590a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="403" y="317.28" font-size="18" font-weight="600" fill="#a9590a" text-anchor="start">79</text>
+<rect x="461" y="325.6" width="30" height="20.88" rx="2" fill="#ffcf59" stroke="#a9590a" stroke-width="1.8"/>
+<rect x="609" y="253.68" width="21" height="20" rx="2" fill="#ffe29e" stroke="#ae8130" stroke-width="1.3"/>
+<path d="M456 325.6L496 325.6" fill="none" stroke="#132d4a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M476 325.6l22 -37h22" fill="none" stroke="#465f78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="528" y="295.6" font-size="19" font-weight="600" fill="#132d4a" text-anchor="start">上沿 80</text>
+<text x="394" y="387" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">框上沿已经越过第 79 行。</text>
+<text x="394" y="424" font-size="20" font-weight="600" fill="#07816c" text-anchor="start">置位 EnableTurn</text>
+<text x="752" y="114" font-size="22" font-weight="700" fill="#132d4a" text-anchor="start">③  方向切换一次</text>
+<rect x="752" y="140" width="327" height="208.8" rx="4" fill="#e2eaf2" />
+<path d="M760 348.79999999999995l89 -209h132l91 209Z" fill="#fff"/>
+<path d="M754 256L1077 256" fill="none" stroke="#1564bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="761" y="250" font-size="18" font-weight="600" fill="#1564bd" text-anchor="start">50</text>
+<path d="M754 323.28L1077 323.28" fill="none" stroke="#a9590a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="761" y="317.28" font-size="18" font-weight="600" fill="#a9590a" text-anchor="start">79</text>
+<rect x="965" y="272.24" width="30" height="27.84" rx="2" fill="#ffcf59" stroke="#a9590a" stroke-width="1.8"/>
+<circle cx="980" cy="286.16" r="4.5" fill="#07816c" stroke="#fff" stroke-width="2.8"/>
+<path d="M973 286.15999999999997l-42 -56h-21" fill="none" stroke="#07816c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="904" y="237.16" font-size="19" font-weight="700" fill="#07816c" text-anchor="end">中心 63</text>
+<text x="752" y="387" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">最近的目标换成下一只。</text>
+<text x="752" y="424" font-size="20" font-weight="600" fill="#07816c" text-anchor="start">换边并扣掉一次 YellowCount</text>
+</g></svg>

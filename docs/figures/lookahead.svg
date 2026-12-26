@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 438" width="1120" height="438" lang="zh-CN" role="img" aria-labelledby="title description">
+<title id="title">原定打角行已经看不到路时</title><desc id="description">计算示例   /   Topline = 50</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, WenQuanYi Micro Hei, sans-serif">
+<rect x="0" y="0" width="1120" height="438" rx="20" fill="#f6f8fb" />
+<text x="34" y="49" font-size="28" font-weight="700" fill="#132d4a" text-anchor="start">原定打角行已经看不到路时</text>
+<path d="M34 72L1086 72" fill="none" stroke="#ccd9e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1086" y="48" font-size="20" font-weight="500" fill="#465f78" text-anchor="end">计算示例   /   Topline = 50</text>
+<rect x="56" y="104" width="492" height="293" rx="4" fill="white" stroke="#c9d9e9"/>
+<rect x="56" y="104" width="492" height="134.2" rx="0" fill="#dce5ef" />
+<path d="M56 177.2L548 177.2" fill="none" stroke="#a9590a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M56 183.3L548 183.3" fill="none" stroke="#a9590a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M56 238.2L548 238.2" fill="none" stroke="#132d4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 244.3L548 244.3" fill="none" stroke="#07816c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M56 250.4L548 250.4" fill="none" stroke="#07816c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="76" y="139" font-size="19" font-weight="500" fill="#465f78" text-anchor="start">封顶行以上，缺少有效边线</text>
+<path d="M302 238.2L302 394" fill="none" stroke="#465f78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="76" y="166" font-size="19" font-weight="600" fill="#a9590a" text-anchor="start">预设行 40、41</text>
+<text x="524" y="228.2" font-size="19" font-weight="600" fill="#132d4a" text-anchor="end">封顶行 50</text>
+<text x="76" y="293" font-size="19" font-weight="600" fill="#07816c" text-anchor="start">改用 51、52</text>
+<path d="M88 189.3L88 241.3" fill="none" stroke="#132d4a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M88 241.3L81.22 231.4" fill="none" stroke="#132d4a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M88 241.3L94.78 231.4" fill="none" stroke="#132d4a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="321.68" cy="244.3" r="5" fill="#07816c" stroke="#fff" stroke-width="2.8"/>
+<circle cx="315.12" cy="250.4" r="5" fill="#07816c" stroke="#fff" stroke-width="2.8"/>
+<path d="M321.68 244.29999999999998l57 35h35" fill="none" stroke="#07816c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="525" y="285.3" font-size="18" font-weight="600" fill="#07816c" text-anchor="end">x = 81</text>
+<path d="M315.12 250.39999999999998l40 67h61" fill="none" stroke="#07816c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="525" y="323.4" font-size="18" font-weight="600" fill="#07816c" text-anchor="end">x = 79</text>
+<text x="293" y="376" font-size="18" font-weight="500" fill="#465f78" text-anchor="end">中心列 x = 75</text>
+<text x="598" y="134" font-size="23" font-weight="700" fill="#132d4a" text-anchor="start">取样位置往下移</text>
+<text x="598" y="177" font-size="20" font-weight="400" fill="#465f78" text-anchor="start">第 51、52 行相对中心列偏了 6 和 4。</text>
+<path d="M598 201L1077 201" fill="none" stroke="#ccd9e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="598" y="241" font-size="22" font-weight="700" fill="#132d4a" text-anchor="start">按 7∶3 加权，再补偿转向</text>
+<text x="598" y="282" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">加权偏差</text>
+<text x="780" y="282" font-size="20" font-weight="600" fill="#132d4a" text-anchor="start">0.7 × 6 + 0.3 × 4 = 5.4</text>
+<text x="598" y="323" font-size="19" font-weight="400" fill="#465f78" text-anchor="start">补偿系数</text>
+<text x="780" y="323" font-size="20" font-weight="600" fill="#132d4a" text-anchor="start">1 + 0.15 × 10 = 2.5</text>
+<rect x="586" y="349" width="492" height="55" rx="7" fill="#dcefe9" />
+<text x="598" y="384" font-size="20" font-weight="600" fill="#07816c" text-anchor="start">取整后输出</text>
+<text x="780" y="384" font-size="23" font-weight="700" fill="#07816c" text-anchor="start">int(5.4 × 2.5) = 13</text>
+</g></svg>
